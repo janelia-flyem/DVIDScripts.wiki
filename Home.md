@@ -11,4 +11,5 @@ This project is a collection of useful python scripts to work with certain datat
 
 **Update Data Scripts**
 * **update_annot_syn_bodyID_batch.py** script that will update raveler annotation synapse files with bodyIDs from DVID.
-* **update_bookmarks_bodyID.py**script that will update raveler annotation bookmark files with bodyIDs from DVID.
+* **update_bookmarks_bodyID.py** script that will update raveler annotation bookmark files with bodyIDs from DVID.
+* **generate_body_synapses_dvid.py** script that will update body_synapse data using synapses loaded onto DVID (annotations data type) for use with the body sequencer.
